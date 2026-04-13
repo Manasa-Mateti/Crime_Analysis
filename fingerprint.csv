@@ -1,0 +1,11 @@
+weapon,location,time,fingerprint,crime_type
+knife,home,night,yes,homicide
+gun,street,night,no,robbery
+none,office,day,yes,cybercrime
+knife,street,night,yes,assault
+gun,bank,day,no,robbery
+knife,home,night,yes,homicide
+gun,street,night,no,robbery
+none,office,day,yes,cybercrime
+knife,street,night,yes,assault
+gun,bank,day,no,robbery
